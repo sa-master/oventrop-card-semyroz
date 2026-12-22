@@ -1,0 +1,9 @@
+{
+  // Сервер різдвяних привітань для електронних візиток
+  "name": "vitannia",
+  "main": "src/index.js",
+  "compatibility_date": "2026-11-18",
+  "workers_dev": true,
+  "observability": { "enabled": true },
+  "kv_namespaces": [{ "binding": "KV" }]
+}
