@@ -17,15 +17,15 @@ body{min-height:100vh;min-height:100svh;background:var(--bg);color:var(--navy);
  padding:calc(22px + env(safe-area-inset-top)) 18px calc(18px + env(safe-area-inset-bottom))}
 header,main{width:100%;max-width:420px}
 .logo{height:44px;display:flex;align-items:center;justify-content:center}
-.logo img{max-height:44px;max-width:220px;display:block}
+.logo img{max-height:46px;max-width:220px;display:block}
 .logo span{font-size:30px;font-weight:700;letter-spacing:-.5px}
 .rule{height:2px;background:var(--blue);margin-top:16px}
-main{flex:1;display:flex;flex-direction:column;justify-content:center;padding:24px 0}
+main{flex:1;display:flex;flex-direction:column;justify-content:center;padding:18px 0}
 .who{text-align:center}
-.portrait{position:relative;width:184px;height:184px;margin:0 auto 18px}
-.portrait svg{position:absolute;inset:0;width:100%;height:100%}
-.face{position:absolute;inset:17px;border-radius:50%;overflow:hidden;background:#e6f5fb;
- display:grid;place-items:center;font-size:46px;font-weight:600}
+.portrait{position:relative;width:232px;height:232px;margin:0 auto 12px}
+.mark{position:absolute;inset:0;width:100%;height:100%}
+.face{position:absolute;inset:54px;border-radius:50%;overflow:hidden;background:#e6f5fb;
+ display:grid;place-items:center;font-size:40px;font-weight:600}
 .face img{width:100%;height:100%;object-fit:cover;display:block}
 h1{font-size:27px;line-height:1.2;font-weight:700;letter-spacing:-.3px}
 .org{margin-top:5px;font-size:16px;color:var(--muted)}
@@ -53,11 +53,8 @@ footer{font-size:13px;color:var(--muted)}
 <main>
  <section class="who">
   <div class="portrait">
-   <svg viewBox="0 0 184 184" aria-hidden="true"><g fill="none" stroke-width="8">
-    <circle cx="92" cy="92" r="86" stroke="#00a3e0" pathLength="360" stroke-dasharray="82 8" transform="rotate(-86 92 92)"/>
-    <circle cx="92" cy="92" r="86" stroke="#003b73" pathLength="360" stroke-dasharray="82 278" transform="rotate(4 92 92)"/>
-   </g></svg>
-   <div class="face"><img src="photo.jpg" alt="Семироз Михайло" width="150" height="150" onerror="this.outerHTML='СМ'"></div>
+   <img class="mark" src="oventrop-mark.png" alt="" onerror="this.remove()">
+   <div class="face"><img src="photo.jpg" alt="Семироз Михайло" width="124" height="124" onerror="this.outerHTML='СМ'"></div>
   </div>
   <h1>Семироз Михайло</h1>
   <p class="org">Oventrop Ukraine</p>
