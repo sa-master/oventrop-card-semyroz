@@ -5,6 +5,7 @@ const CARDS = {
   rakov: "https://oleksii-rakov.pages.dev",
   morhunov: "https://yaroslav-morhunov.pages.dev",
   sribnyi: "https://denys-sribnyi.pages.dev",
+  solovey: "https://tetiana-solovey.pages.dev",
 };
 
 export default {
